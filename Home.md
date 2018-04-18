@@ -2,7 +2,7 @@
 
 AdvancedLog for PowerShell is an easy, abstract command-set to implement Logging-Features to your powershell-scripts. Without reinventing the wheel again and again. 
 
-**# What you can do with it? **
+# **What you can do with it?**
 
 ## Standard-Messages
 `Write-Log –Message "Standard-Messages" –Type Info`
